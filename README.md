@@ -4,9 +4,9 @@ FaultLens AI: An Intelligent System for Predicting, Detecting and Analysing Soft
 1. GROUP MEMBERS
 
 1. KONGE HARSHITHA 
-2. SHRAVANI B
-3. VIDYA DAIMANE
-4. LIKHITHA S K
+2. SHRAVANI B 
+3. VIDYA DAIMANE 
+4. LIKHITHA SK
 
 2. ABSTRACT
 
