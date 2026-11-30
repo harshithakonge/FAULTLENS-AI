@@ -1,0 +1,373 @@
+{
+    "total_anomaly_records": 1312,
+    "propagation_events": 68,
+    "events": [
+        {
+            "start_record": 1,
+            "end_record": 160,
+            "records_involved": 160
+        },
+        {
+            "start_record": 856,
+            "end_record": 1121,
+            "records_involved": 266
+        },
+        {
+            "start_record": 2281,
+            "end_record": 2281,
+            "records_involved": 1
+        },
+        {
+            "start_record": 2337,
+            "end_record": 2337,
+            "records_involved": 1
+        },
+        {
+            "start_record": 2475,
+            "end_record": 2475,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3704,
+            "end_record": 3704,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3718,
+            "end_record": 3719,
+            "records_involved": 2
+        },
+        {
+            "start_record": 3721,
+            "end_record": 3724,
+            "records_involved": 4
+        },
+        {
+            "start_record": 3851,
+            "end_record": 3860,
+            "records_involved": 10
+        },
+        {
+            "start_record": 3874,
+            "end_record": 3874,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3876,
+            "end_record": 3876,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3901,
+            "end_record": 3901,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3903,
+            "end_record": 3906,
+            "records_involved": 4
+        },
+        {
+            "start_record": 3908,
+            "end_record": 3912,
+            "records_involved": 5
+        },
+        {
+            "start_record": 3917,
+            "end_record": 3918,
+            "records_involved": 2
+        },
+        {
+            "start_record": 3941,
+            "end_record": 3963,
+            "records_involved": 23
+        },
+        {
+            "start_record": 3965,
+            "end_record": 3966,
+            "records_involved": 2
+        },
+        {
+            "start_record": 3971,
+            "end_record": 3971,
+            "records_involved": 1
+        },
+        {
+            "start_record": 3974,
+            "end_record": 3975,
+            "records_involved": 2
+        },
+        {
+            "start_record": 3978,
+            "end_record": 3986,
+            "records_involved": 9
+        },
+        {
+            "start_record": 3995,
+            "end_record": 3997,
+            "records_involved": 3
+        },
+        {
+            "start_record": 4748,
+            "end_record": 4792,
+            "records_involved": 45
+        },
+        {
+            "start_record": 4796,
+            "end_record": 4796,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4798,
+            "end_record": 4798,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4801,
+            "end_record": 4846,
+            "records_involved": 46
+        },
+        {
+            "start_record": 4848,
+            "end_record": 4848,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4851,
+            "end_record": 4852,
+            "records_involved": 2
+        },
+        {
+            "start_record": 4856,
+            "end_record": 4856,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4858,
+            "end_record": 4858,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4862,
+            "end_record": 4862,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4866,
+            "end_record": 4969,
+            "records_involved": 104
+        },
+        {
+            "start_record": 4971,
+            "end_record": 4971,
+            "records_involved": 1
+        },
+        {
+            "start_record": 4974,
+            "end_record": 5010,
+            "records_involved": 37
+        },
+        {
+            "start_record": 5013,
+            "end_record": 5013,
+            "records_involved": 1
+        },
+        {
+            "start_record": 5025,
+            "end_record": 5025,
+            "records_involved": 1
+        },
+        {
+            "start_record": 5030,
+            "end_record": 5066,
+            "records_involved": 37
+        },
+        {
+            "start_record": 5068,
+            "end_record": 5085,
+            "records_involved": 18
+        },
+        {
+            "start_record": 5087,
+            "end_record": 5088,
+            "records_involved": 2
+        },
+        {
+            "start_record": 5136,
+            "end_record": 5136,
+            "records_involved": 1
+        },
+        {
+            "start_record": 5138,
+            "end_record": 5290,
+            "records_involved": 153
+        },
+        {
+            "start_record": 6182,
+            "end_record": 6194,
+            "records_involved": 13
+        },
+        {
+            "start_record": 6198,
+            "end_record": 6198,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6207,
+            "end_record": 6207,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6210,
+            "end_record": 6210,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6212,
+            "end_record": 6216,
+            "records_involved": 5
+        },
+        {
+            "start_record": 6222,
+            "end_record": 6248,
+            "records_involved": 27
+        },
+        {
+            "start_record": 6251,
+            "end_record": 6274,
+            "records_involved": 24
+        },
+        {
+            "start_record": 6276,
+            "end_record": 6276,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6278,
+            "end_record": 6289,
+            "records_involved": 12
+        },
+        {
+            "start_record": 6291,
+            "end_record": 6296,
+            "records_involved": 6
+        },
+        {
+            "start_record": 6302,
+            "end_record": 6302,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6305,
+            "end_record": 6305,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6307,
+            "end_record": 6307,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6311,
+            "end_record": 6311,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6313,
+            "end_record": 6527,
+            "records_involved": 215
+        },
+        {
+            "start_record": 6594,
+            "end_record": 6604,
+            "records_involved": 11
+        },
+        {
+            "start_record": 6665,
+            "end_record": 6665,
+            "records_involved": 1
+        },
+        {
+            "start_record": 6667,
+            "end_record": 6668,
+            "records_involved": 2
+        },
+        {
+            "start_record": 6670,
+            "end_record": 6671,
+            "records_involved": 2
+        },
+        {
+            "start_record": 6673,
+            "end_record": 6675,
+            "records_involved": 3
+        },
+        {
+            "start_record": 6707,
+            "end_record": 6707,
+            "records_involved": 1
+        },
+        {
+            "start_record": 7622,
+            "end_record": 7634,
+            "records_involved": 13
+        },
+        {
+            "start_record": 7996,
+            "end_record": 7996,
+            "records_involved": 1
+        },
+        {
+            "start_record": 8011,
+            "end_record": 8011,
+            "records_involved": 1
+        },
+        {
+            "start_record": 8013,
+            "end_record": 8013,
+            "records_involved": 1
+        },
+        {
+            "start_record": 8040,
+            "end_record": 8048,
+            "records_involved": 9
+        },
+        {
+            "start_record": 8111,
+            "end_record": 8111,
+            "records_involved": 1
+        },
+        {
+            "start_record": 8122,
+            "end_record": 8123,
+            "records_involved": 2
+        }
+    ],
+    "top_ranked_metrics": [
+        {
+            "rank": 1,
+            "metric": "Metric_33",
+            "abnormality_score": 43.9095
+        },
+        {
+            "rank": 2,
+            "metric": "Metric_29",
+            "abnormality_score": 6.4359
+        },
+        {
+            "rank": 3,
+            "metric": "Metric_32",
+            "abnormality_score": 3.9543
+        },
+        {
+            "rank": 4,
+            "metric": "Metric_24",
+            "abnormality_score": 2.041
+        },
+        {
+            "rank": 5,
+            "metric": "Metric_35",
+            "abnormality_score": 1.8924
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+[
+    {
+        "fingerprint_id": 1,
+        "incident_type": "Abnormal Pattern 1",
+        "incident_count": 54,
+        "top_possible_root_causes": [
+            {
+                "rank": 1,
+                "metric": "Metric_33",
+                "abnormality_score": 43.9095
+            },
+            {
+                "rank": 2,
+                "metric": "Metric_29",
+                "abnormality_score": 6.4359
+            },
+            {
+                "rank": 3,
+                "metric": "Metric_32",
+                "abnormality_score": 3.9543
+            },
+            {
+                "rank": 4,
+                "metric": "Metric_24",
+                "abnormality_score": 2.041
+            },
+            {
+                "rank": 5,
+                "metric": "Metric_35",
+                "abnormality_score": 1.8924
+            }
+        ],
+        "propagation_event_count": 68,
+        "analysis": "Ranked metric abnormalities and consecutive anomaly periods are provided for investigation.",
+        "recommendation": "Inspect the highest-ranked metrics and review system logs around the identified anomaly periods."
+    },
+    {
+        "fingerprint_id": 2,
+        "incident_type": "Abnormal Pattern 2",
+        "incident_count": 908,
+        "top_possible_root_causes": [
+            {
+                "rank": 1,
+                "metric": "Metric_33",
+                "abnormality_score": 43.9095
+            },
+            {
+                "rank": 2,
+                "metric": "Metric_29",
+                "abnormality_score": 6.4359
+            },
+            {
+                "rank": 3,
+                "metric": "Metric_32",
+                "abnormality_score": 3.9543
+            },
+            {
+                "rank": 4,
+                "metric": "Metric_24",
+                "abnormality_score": 2.041
+            },
+            {
+                "rank": 5,
+                "metric": "Metric_35",
+                "abnormality_score": 1.8924
+            }
+        ],
+        "propagation_event_count": 68,
+        "analysis": "Ranked metric abnormalities and consecutive anomaly periods are provided for investigation.",
+        "recommendation": "Inspect the highest-ranked metrics and review system logs around the identified anomaly periods."
+    },
+    {
+        "fingerprint_id": 3,
+        "incident_type": "Abnormal Pattern 3",
+        "incident_count": 350,
+        "top_possible_root_causes": [
+            {
+                "rank": 1,
+                "metric": "Metric_33",
+                "abnormality_score": 43.9095
+            },
+            {
+                "rank": 2,
+                "metric": "Metric_29",
+                "abnormality_score": 6.4359
+            },
+            {
+                "rank": 3,
+                "metric": "Metric_32",
+                "abnormality_score": 3.9543
+            },
+            {
+                "rank": 4,
+                "metric": "Metric_24",
+                "abnormality_score": 2.041
+            },
+            {
+                "rank": 5,
+                "metric": "Metric_35",
+                "abnormality_score": 1.8924
+            }
+        ],
+        "propagation_event_count": 68,
+        "analysis": "Ranked metric abnormalities and consecutive anomaly periods are provided for investigation.",
+        "recommendation": "Inspect the highest-ranked metrics and review system logs around the identified anomaly periods."
+    }
+]
