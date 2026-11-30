@@ -1,0 +1,6564 @@
+{
+    "total_anomaly_records": 1312,
+    "temporal_propagation": [
+        {
+            "record_id": 1,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 2,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 9,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 10,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 11,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 12,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 13,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 14,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 15,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 16,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 17,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 18,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 19,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 20,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 21,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 22,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 23,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 24,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 25,
+            "abnormal_metrics": [
+                "Metric_13"
+            ]
+        },
+        {
+            "record_id": 26,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 27,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 28,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 29,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 30,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 31,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 32,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 33,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 34,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 35,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 36,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 37,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 38,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 39,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 40,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 41,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 42,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 43,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 44,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 45,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 46,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 47,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 48,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 49,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 50,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 51,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 52,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 53,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 54,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 55,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 56,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 57,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 58,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 59,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 60,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 61,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 62,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 63,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 64,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 65,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 66,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 67,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 68,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 69,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 70,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 71,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 72,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 73,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 74,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 75,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 76,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 77,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 78,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 79,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 80,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 81,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 82,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 83,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 84,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 85,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 86,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 87,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 88,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 89,
+            "abnormal_metrics": [
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 90,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 91,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 92,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 93,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 94,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 95,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 96,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 97,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 98,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 99,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 100,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 101,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 102,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 103,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 104,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 105,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 106,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 107,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 108,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 109,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 110,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 111,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 112,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 113,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 114,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 115,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 116,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 117,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 118,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 119,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 120,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 121,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 122,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 123,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 124,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 125,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 126,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 127,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 128,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 129,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 130,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 131,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 132,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 133,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 134,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 135,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 136,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 137,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 138,
+            "abnormal_metrics": [
+                "Metric_8",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 139,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 140,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 141,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 142,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 143,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 144,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 145,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 146,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 147,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 148,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 149,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 150,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 151,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 152,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 153,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 154,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 155,
+            "abnormal_metrics": [
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 156,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 157,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 158,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 159,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 160,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_13",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 856,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 857,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 858,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 859,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 860,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 861,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 862,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 863,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 864,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 865,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 866,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 867,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 868,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 869,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 870,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 871,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 872,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 873,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 874,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 875,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 876,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 877,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 878,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 879,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 880,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 881,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 882,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 883,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 884,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 885,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 886,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 887,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 888,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 889,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 890,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 891,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 892,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 893,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 894,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 895,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 896,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 897,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 898,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 899,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 900,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 901,
+            "abnormal_metrics": [
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 902,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 903,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 904,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 905,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 906,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 907,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 908,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 909,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 910,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 911,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 912,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 913,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 914,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 915,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 916,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 917,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 918,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 919,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 920,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 921,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 922,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 923,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 924,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 925,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 926,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 927,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 928,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 929,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 930,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 931,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 932,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 933,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 934,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 935,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 936,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 937,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 938,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 939,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 940,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 941,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 942,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 943,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 944,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 945,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 946,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 947,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 948,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 949,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 950,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 951,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 952,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 953,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 954,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 955,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 956,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 957,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 958,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 959,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 960,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 961,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 962,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 963,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 964,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 965,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 966,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 967,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 968,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 969,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 970,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 971,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 972,
+            "abnormal_metrics": [
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 973,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 974,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 975,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 976,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 977,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 978,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 979,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 980,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 981,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 982,
+            "abnormal_metrics": [
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 983,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 984,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 985,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 986,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 987,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 988,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 989,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 990,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 991,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 992,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 993,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 994,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 995,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 996,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 997,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 998,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 999,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 1000,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1001,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1002,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1003,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1004,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1005,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1006,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1007,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1008,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1009,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1010,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1011,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1012,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1013,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1014,
+            "abnormal_metrics": [
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 1015,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1016,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 1017,
+            "abnormal_metrics": [
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 1018,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1019,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1020,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1021,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1022,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1023,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1024,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1025,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1026,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1027,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1028,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1029,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1030,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1031,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1032,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1033,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1034,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1035,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1036,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1037,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1038,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1039,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 1040,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1041,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1042,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1043,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1044,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1045,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1046,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1047,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1048,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1049,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1050,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 1051,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1052,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1053,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 1054,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1055,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 1056,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1057,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1058,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1059,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1060,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 1061,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1062,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1063,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 1064,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 1065,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1066,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1067,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1068,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1069,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 1070,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1071,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1072,
+            "abnormal_metrics": [
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 1073,
+            "abnormal_metrics": [
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 1074,
+            "abnormal_metrics": [
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 1075,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1076,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1077,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1078,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1079,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1080,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1081,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1082,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1083,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1084,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1085,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1086,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1087,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1088,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1089,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1090,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1091,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1092,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1093,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1094,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1095,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1096,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1097,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1098,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1099,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 1100,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_30",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 1101,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1102,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1103,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2"
+            ]
+        },
+        {
+            "record_id": 1104,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1105,
+            "abnormal_metrics": [
+                "Metric_19"
+            ]
+        },
+        {
+            "record_id": 1106,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1107,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1108,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1109,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1110,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1111,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1112,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1113,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1114,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1115,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1116,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1117,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1118,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1119,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1120,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 1121,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 2281,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 2337,
+            "abnormal_metrics": [
+                "Metric_23",
+                "Metric_25"
+            ]
+        },
+        {
+            "record_id": 2475,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3704,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3718,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3719,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3721,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3722,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3723,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3724,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3851,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3852,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3853,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3854,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3855,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3856,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3857,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3858,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3859,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3860,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3874,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3876,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3901,
+            "abnormal_metrics": [
+                "Metric_0",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3903,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3904,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3905,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3906,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3908,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3909,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3910,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3911,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3912,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3917,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3918,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 3941,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3942,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3943,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_33"
+            ]
+        },
+        {
+            "record_id": 3944,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3945,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3946,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3947,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3948,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3949,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3950,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3951,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3952,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3953,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3954,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3955,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3956,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3957,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3958,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3959,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3960,
+            "abnormal_metrics": [
+                "Metric_3"
+            ]
+        },
+        {
+            "record_id": 3961,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3962,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3963,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3965,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3966,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3971,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3974,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3975,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3978,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3979,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3980,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3981,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3982,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3983,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3984,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3985,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3986,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 3995,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3996,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 3997,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4748,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4749,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4750,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4751,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4752,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4753,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4754,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4755,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4756,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4757,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4758,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4759,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4760,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4761,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4762,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4763,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4764,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4765,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4766,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4767,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4768,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4769,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4770,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4771,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4772,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4773,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4774,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4775,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4776,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4777,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4778,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4779,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4780,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4781,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4782,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4783,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4784,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4785,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4786,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4787,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4788,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4789,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4790,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4791,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4792,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4796,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4798,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4801,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4802,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4803,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4804,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4805,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4806,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4807,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4808,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4809,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4810,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4811,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4812,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4813,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4814,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4815,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4816,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4817,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4818,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4819,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4820,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4821,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4822,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4823,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4824,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4825,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4826,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4827,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4828,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4829,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4830,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4831,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4832,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4833,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4834,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4835,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4836,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4837,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4838,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4839,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4840,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4841,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4842,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4843,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4844,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4845,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4846,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4848,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4851,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4852,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4856,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4858,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4862,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4866,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4867,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4868,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4869,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4870,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4871,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4872,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4873,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4874,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4875,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4876,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4877,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4878,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4879,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4880,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4881,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4882,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4883,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4884,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4885,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4886,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4887,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4888,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4889,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4890,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4891,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4892,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4893,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4894,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4895,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4896,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4897,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4898,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4899,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4900,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4901,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4902,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4903,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4904,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4905,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4906,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4907,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4908,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4909,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4910,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4911,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4912,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4913,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4914,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4915,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4916,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4917,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4918,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4919,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4920,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4921,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4922,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4923,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4924,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4925,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4926,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4927,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4928,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4929,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4930,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4931,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4932,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4933,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4934,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4935,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4936,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4937,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4938,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4939,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4940,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4941,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4942,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4943,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4944,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4945,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4946,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4947,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4948,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4949,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4950,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4951,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4952,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 4953,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4954,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4955,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4956,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4957,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4958,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4959,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4960,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4961,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4962,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4963,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4964,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4965,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4966,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4967,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4968,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4969,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4971,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4974,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4975,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4976,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4977,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4978,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4979,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4980,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4981,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4982,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4983,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4984,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4985,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4986,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4987,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4988,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4989,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4990,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4991,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4992,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4993,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4994,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4995,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4996,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4997,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4998,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 4999,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5000,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5001,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5002,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5003,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5004,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5005,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5006,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5007,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5008,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5009,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5010,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 5013,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5025,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5030,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5031,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5032,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5033,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5034,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5035,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5036,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5037,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5038,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5039,
+            "abnormal_metrics": [
+                "Metric_8",
+                "Metric_14"
+            ]
+        },
+        {
+            "record_id": 5040,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5041,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5042,
+            "abnormal_metrics": [
+                "Metric_13"
+            ]
+        },
+        {
+            "record_id": 5043,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5044,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5045,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5046,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5047,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5048,
+            "abnormal_metrics": [
+                "Metric_11",
+                "Metric_12"
+            ]
+        },
+        {
+            "record_id": 5049,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5050,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5051,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5052,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5053,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5054,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5055,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5056,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5057,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5058,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5059,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5060,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5061,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5062,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5063,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5064,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5065,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5066,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5068,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5069,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5070,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5071,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5072,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 5073,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5074,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5075,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5076,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5077,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5078,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5079,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5080,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5081,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5082,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5083,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5084,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5085,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5087,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5088,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5136,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5138,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5139,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5140,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5141,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5142,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5143,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5144,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5145,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5146,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5147,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 5148,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5149,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5150,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5151,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5152,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5153,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5154,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5155,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5156,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5157,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5158,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5159,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5160,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5161,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5162,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5163,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5164,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5165,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5166,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5167,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5168,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5169,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5170,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5171,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5172,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5173,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5174,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5175,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5176,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5177,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5178,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5179,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5180,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5181,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5182,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5183,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5184,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5185,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5186,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5187,
+            "abnormal_metrics": [
+                "Metric_1"
+            ]
+        },
+        {
+            "record_id": 5188,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5189,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5190,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5191,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 5192,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5193,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5194,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5195,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5196,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5197,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5198,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5199,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5200,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5201,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5202,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5203,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5204,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5205,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5206,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5207,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5208,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5209,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5210,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5211,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5212,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5213,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5214,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5215,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5216,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5217,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5218,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5219,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5220,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5221,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5222,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5223,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5224,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5225,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5226,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5227,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5228,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5229,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5230,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5231,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5232,
+            "abnormal_metrics": [
+                "Metric_8",
+                "Metric_11",
+                "Metric_12",
+                "Metric_14"
+            ]
+        },
+        {
+            "record_id": 5233,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5234,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5235,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5236,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5237,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5238,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5239,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5240,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5241,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5242,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5243,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5244,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5245,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5246,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5247,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5248,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 5249,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5250,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5251,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5252,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5253,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5254,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5255,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5256,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5257,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5258,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5259,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5260,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5261,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5262,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5263,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5264,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5265,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5266,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5267,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5268,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5269,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5270,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5271,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5272,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5273,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5274,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5275,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5276,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5277,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5278,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5279,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5280,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5281,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5282,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5283,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5284,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5285,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5286,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5287,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5288,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 5289,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 5290,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6182,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6183,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6184,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6185,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6186,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6187,
+            "abnormal_metrics": [
+                "Metric_11",
+                "Metric_12"
+            ]
+        },
+        {
+            "record_id": 6188,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6189,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6190,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6191,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6192,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6193,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6194,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6198,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6207,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6210,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6212,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6213,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6214,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6215,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6216,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6222,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6223,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6224,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6225,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6226,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6227,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6228,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6229,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6230,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6231,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6232,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6233,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6234,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6235,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6236,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6237,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6238,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6239,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6240,
+            "abnormal_metrics": [
+                "Metric_11"
+            ]
+        },
+        {
+            "record_id": 6241,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6242,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6243,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6244,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6245,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6246,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6247,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6248,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6251,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6252,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6253,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6254,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6255,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6256,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6257,
+            "abnormal_metrics": [
+                "Metric_8",
+                "Metric_11",
+                "Metric_12"
+            ]
+        },
+        {
+            "record_id": 6258,
+            "abnormal_metrics": [
+                "Metric_14"
+            ]
+        },
+        {
+            "record_id": 6259,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6260,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6261,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6262,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6263,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6264,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6265,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6266,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6267,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6268,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6269,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 6270,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6271,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6272,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6273,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6274,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6276,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6278,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6279,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6280,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6281,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6282,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6283,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6284,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6285,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6286,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6287,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6288,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6289,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6291,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6292,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6293,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6294,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6295,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6296,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6302,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6305,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6307,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6311,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6313,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6314,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6315,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6316,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6317,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6318,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6319,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6320,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6321,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6322,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6323,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6324,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6325,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6326,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6327,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6328,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6329,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6330,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6331,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6332,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6333,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 6334,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6335,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6336,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6337,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6338,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6339,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6340,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6341,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6342,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6343,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6344,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6345,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6346,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6347,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6348,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6349,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6350,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6351,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6352,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6353,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6354,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6355,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6356,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6357,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6358,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6359,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6360,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6361,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6362,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6363,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6364,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6365,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6366,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6367,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6368,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6369,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6370,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6371,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6372,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6373,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6374,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6375,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6376,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6377,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6378,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6379,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6380,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6381,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6382,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6383,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6384,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6385,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6386,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6387,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6388,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6389,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 6390,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6391,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6392,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6393,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6394,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6395,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6396,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6397,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6398,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6399,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6400,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6401,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6402,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6403,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6404,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6405,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6406,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6407,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6408,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6409,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6410,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6411,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6412,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6413,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6414,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6415,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6416,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6417,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6418,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6419,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6420,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6421,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6422,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6423,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6424,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6425,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6426,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6427,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6428,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6429,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6430,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6431,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6432,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6433,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6434,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6435,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6436,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6437,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6438,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6439,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6440,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6441,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6442,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6443,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6444,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6445,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6446,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6447,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6448,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6449,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6450,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6451,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6452,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6453,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 6454,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6455,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6456,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6457,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6458,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6459,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6460,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6461,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6462,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6463,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6464,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6465,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6466,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6467,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6468,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6469,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6470,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6471,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6472,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6473,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6474,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6475,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6476,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6477,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6478,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6479,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6480,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 6481,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6482,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6483,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6484,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6485,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6486,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6487,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6488,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6489,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6490,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6491,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6492,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6493,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6494,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6495,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6496,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6497,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6498,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6499,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6500,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6501,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6502,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6503,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6504,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6505,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6506,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6507,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6508,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6509,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6510,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6511,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6512,
+            "abnormal_metrics": [
+                "Metric_11",
+                "Metric_12",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6513,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6514,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6515,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6516,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6517,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6518,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6519,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6520,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6521,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6522,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6523,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6524,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6525,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6526,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 6527,
+            "abnormal_metrics": [
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6594,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_33",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6595,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6596,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_33",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6597,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6598,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_33",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6599,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6600,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6601,
+            "abnormal_metrics": [
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6602,
+            "abnormal_metrics": [
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6603,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_3",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6604,
+            "abnormal_metrics": [
+                "Metric_24",
+                "Metric_29",
+                "Metric_31"
+            ]
+        },
+        {
+            "record_id": 6665,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6667,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6668,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6670,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6671,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6673,
+            "abnormal_metrics": [
+                "Metric_2",
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_33",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6674,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6675,
+            "abnormal_metrics": [
+                "Metric_3",
+                "Metric_18",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 6707,
+            "abnormal_metrics": [
+                "Metric_1",
+                "Metric_2",
+                "Metric_3",
+                "Metric_19",
+                "Metric_20",
+                "Metric_21",
+                "Metric_24",
+                "Metric_27",
+                "Metric_29",
+                "Metric_30",
+                "Metric_31",
+                "Metric_34",
+                "Metric_35"
+            ]
+        },
+        {
+            "record_id": 7622,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7623,
+            "abnormal_metrics": [
+                "Metric_10",
+                "Metric_15"
+            ]
+        },
+        {
+            "record_id": 7624,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7625,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7626,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7627,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7628,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7629,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7630,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7631,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7632,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7633,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7634,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 7996,
+            "abnormal_metrics": [
+                "Metric_29"
+            ]
+        },
+        {
+            "record_id": 8011,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8013,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8040,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8041,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8042,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8043,
+            "abnormal_metrics": [
+                "Metric_11"
+            ]
+        },
+        {
+            "record_id": 8044,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8045,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8046,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8047,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8048,
+            "abnormal_metrics": []
+        },
+        {
+            "record_id": 8111,
+            "abnormal_metrics": [
+                "Metric_6"
+            ]
+        },
+        {
+            "record_id": 8122,
+            "abnormal_metrics": [
+                "Metric_6"
+            ]
+        },
+        {
+            "record_id": 8123,
+            "abnormal_metrics": [
+                "Metric_6"
+            ]
+        }
+    ],
+    "root_cause_ranking": [
+        {
+            "rank": 1,
+            "metric": "Metric_33",
+            "abnormality_score": 43.9095
+        },
+        {
+            "rank": 2,
+            "metric": "Metric_29",
+            "abnormality_score": 6.4359
+        },
+        {
+            "rank": 3,
+            "metric": "Metric_32",
+            "abnormality_score": 3.9543
+        },
+        {
+            "rank": 4,
+            "metric": "Metric_24",
+            "abnormality_score": 2.041
+        },
+        {
+            "rank": 5,
+            "metric": "Metric_35",
+            "abnormality_score": 1.8924
+        },
+        {
+            "rank": 6,
+            "metric": "Metric_34",
+            "abnormality_score": 1.8923
+        },
+        {
+            "rank": 7,
+            "metric": "Metric_31",
+            "abnormality_score": 1.8701
+        },
+        {
+            "rank": 8,
+            "metric": "Metric_30",
+            "abnormality_score": 1.8587
+        },
+        {
+            "rank": 9,
+            "metric": "Metric_27",
+            "abnormality_score": 1.8327
+        },
+        {
+            "rank": 10,
+            "metric": "Metric_21",
+            "abnormality_score": 1.8248
+        }
+    ]
+}
