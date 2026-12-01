@@ -1,4 +1,3 @@
-
 import pandas as pd
 import json
 import os
@@ -6,17 +5,17 @@ import os
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 
-# Load server data
+# 1. Load server data
 data = pd.read_csv(
     "data/ServerMachineDataset/test/machine-1-1.txt",
     header=None
 )
 
-# Load ML predictions
+# 2. Load predictions
 with open("backend/predictions.json", "r") as file:
     predictions = json.load(file)
 
-# Recreate the feature data used by the prediction model
+# 3. Recreate the feature dataset used by the model
 previous = data.shift(1)
 average = data.shift(1).rolling(10).mean()
 variation = data.shift(1).rolling(10).std()
@@ -29,12 +28,15 @@ features = pd.concat(
 features.columns = [
     f"feature_{i}" for i in range(features.shape[1])
 ]
+
+# 4. Recreate the same valid-row alignment
 labels = pd.read_csv(
     "data/ServerMachineDataset/test_label/machine-1-1.txt",
     header=None
 )
 
 future_labels = labels.shift(-1)
+
 target = future_labels.iloc[::-1].rolling(
     10, min_periods=10
 ).max().iloc[::-1]
@@ -48,16 +50,28 @@ features = dataset.drop("target", axis=1)
 split = int(len(dataset) * 0.70)
 X_test = features.iloc[split:]
 
-# Select records predicted as anomalies
-anomaly_ids = [
-    item["record_id"] - 1
+# 5. Match prediction IDs to feature rows
+anomaly_positions = [
+    int(item["record_id"]) - 1
     for item in predictions
     if item["predicted_anomaly"] == 1
 ]
 
-anomaly_data = X_test.iloc[anomaly_ids]
+if len(predictions) != len(X_test):
+    raise ValueError(
+        f"Prediction rows ({len(predictions)}) do not match "
+        f"feature test rows ({len(X_test)})."
+    )
 
-# Group similar incidents
+if any(i < 0 or i >= len(X_test) for i in anomaly_positions):
+    raise ValueError("Prediction record ID is outside the feature dataset.")
+
+anomaly_data = X_test.iloc[anomaly_positions]
+
+if len(anomaly_data) == 0:
+    raise ValueError("No predicted anomalies found.")
+
+# 6. Group similar incidents
 scaler = StandardScaler()
 scaled_data = scaler.fit_transform(anomaly_data)
 
@@ -71,26 +85,44 @@ model = KMeans(
 
 groups = model.fit_predict(scaled_data)
 
-# Create incident fingerprints
+# 7. Save group membership and record mapping
 fingerprints = []
 
 for group_id in range(number_of_groups):
 
-    group_records = anomaly_data.iloc[
-        [i for i, label in enumerate(groups) if label == group_id]
+    positions = [
+        i for i, label in enumerate(groups)
+        if label == group_id
+    ]
+
+    group_records = anomaly_data.iloc[positions]
+
+    prediction_record_ids = [
+        anomaly_positions[i] + 1
+        for i in positions
+    ]
+
+    original_data_rows = [
+        int(X_test.index[anomaly_positions[i]])
+        for i in positions
     ]
 
     fingerprints.append({
         "fingerprint_id": int(group_id + 1),
         "incident_type": f"Abnormal Pattern {group_id + 1}",
         "incident_count": int(len(group_records)),
+
+        "record_ids": prediction_record_ids,
+
+        "original_data_row_indices": original_data_rows,
+
         "average_metrics": {
             str(column): round(float(value), 4)
             for column, value in group_records.mean().items()
         }
     })
 
-# Save fingerprints
+# 8. Save results
 os.makedirs("backend", exist_ok=True)
 
 with open("backend/incident_fingerprints.json", "w") as file:
@@ -100,5 +132,12 @@ print("FAULTLENS AI - INCIDENT FINGERPRINTING")
 print("--------------------------------------")
 print("Anomalies analysed:", len(anomaly_data))
 print("Incident groups:", number_of_groups)
-print("Fingerprints saved successfully!")
+
+for item in fingerprints:
+    print(
+        f"Group {item['fingerprint_id']}: "
+        f"{item['incident_count']} incidents"
+    )
+
+print("Record IDs mapped successfully!")
 print("Output: backend/incident_fingerprints.json")
